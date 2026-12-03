@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/duanyytop/agents-radar",
+  "revision": "acfe2016c920dd16ad1928b3e1ce7c3200c7e44d",
+  "license": "MIT",
+  "licenseFile": "vendor/agents-radar/LICENSE",
+  "referenceFiles": {
+    "index.html": ["web/index.html", "web/styles.css", "web/article.ts"]
+  }
+}

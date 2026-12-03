@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="data:,">
+    <title>Agents Radar</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <span class="brand">Agents <em>Radar</em></span>
+      <button id="theme" class="control" type="button">浅色模式</button>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h2>日报归档</h2>
+        <nav id="navigation" aria-label="日报归档"></nav>
+      </aside>
+      <main class="reader">
+        <p id="status" class="status" role="status">正在加载日报…</p>
+        <section id="report" aria-label="报告正文" hidden>
+          <div class="report-toolbar">
+            <time id="report-date"></time>
+            <div class="languages" role="group" aria-label="报告语言">
+              <button id="language-zh" class="control" type="button" lang="zh-CN">中文</button>
+              <button id="language-en" class="control" type="button" lang="en">English</button>
+            </div>
+            <a id="source" target="_blank" rel="noopener noreferrer">查看来源 <span aria-hidden="true">↗</span></a>
+          </div>
+          <article id="article" class="md"></article>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/main.ts"></script>
+  </body>
+</html>
