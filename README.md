@@ -32,4 +32,10 @@ pnpm build
 3. 从 [报告服务](src/features/reports/service.ts) 跟到 [SQLite 访问代码](src/features/reports/repository.ts) 和 [原文归档](src/platform/archive.ts)，对照报告 ID 与文件散列各自标识什么。
 4. 从 [网页 API 客户端](web/api.ts) 跟到 [页面入口](web/main.ts) 和 [Markdown 渲染](web/article.ts)，观察前后端怎样复用 TypeScript 类型。
 
-[产品设计](docs/agents-radar-design.md) · [系统骨架](docs/agents-radar-system-skeleton.md) · [上游复用版本与文件](config/upstream.json) · [上游许可](vendor/agents-radar/LICENSE)
+[产品设计](docs/agents-radar-design.md) · [系统骨架](docs/agents-radar-system-skeleton.md)
+
+## 许可证与上游来源
+
+本项目的原创代码采用 [MIT 许可证](LICENSE)，版权归 Relifest 所有。
+
+阅读页的布局、配色和 Markdown 展示参考了 [duanyytop/agents-radar 的 index.html](https://github.com/duanyytop/agents-radar/blob/acfe2016c920dd16ad1928b3e1ce7c3200c7e44d/index.html)。相关实现见 [页面结构](web/index.html)、[样式](web/styles.css) 和 [文章渲染](web/article.ts)。[复用清单](config/upstream.json) 记录了上游版本和文件对应关系，仓库保留了 [Dylan 的 MIT 版权声明及许可全文](vendor/agents-radar/LICENSE)。

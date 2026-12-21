@@ -1,6 +1,53 @@
+# Dependencies and build output
 node_modules/
-dist/
-data/
+.pnpm-store/
+/dist/
+/build/
+/coverage/
+*.tsbuildinfo
+
+# Local settings and credentials
 .env
-.env.local
+.env.*
+!/.env.example
+/AGENTS.local.md
+/config/*.local.json
+/config/*.local.yaml
+/config/*.local.yml
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+.secrets/
+
+# Reports, databases and runtime files
+/data/
+/logs/
+/cache/
+/.cache/
+/tmp/
+/temp/
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+*.db-wal
+*.db-shm
+*.db-journal
+*.log
+
+# Backups and local tools
+/backups/
+*.bak
+*.backup
+*.bundle
 .DS_Store
+.idea/
+.vscode/*.local.json
